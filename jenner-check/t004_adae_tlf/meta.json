@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_adae_tlf",
+  "source_file": "Programs/adaeT1.sas",
+  "source_commit": "577071210b8dbda2b73845c67c8b986b599c292b",
+  "tier": "real_data",
+  "notes": "Adapts the AE summary-by-SOC pipeline from Programs/adaeT1.sas. Bundle ships 20-subject ADSL across 4 dose arms and 42 AE rows so the PROC SQL INTO: denominators, PROC FREQ subject counts, and DATA-step % derivations all run with realistic non-zero values."
+}

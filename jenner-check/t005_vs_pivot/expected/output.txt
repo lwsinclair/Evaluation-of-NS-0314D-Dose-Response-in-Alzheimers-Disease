@@ -1,0 +1,67 @@
+                          SDTM VS — wide to long pivot, 7 source rows -> many measurement rows                          
+
+
+PROC PRINT: VS1
+-------------------------------------------------------------------------------
+
+  Obs              USUBJID      VISIT  VISITNUM  VSTESTCD                    VSTEST  VSORRES        VSORRESU  VSSTRESN     VSPOS
+-----  -------------------  ---------  --------  --------  ------------------------  -------  --------------  --------  --------
+    1  ACP-103-020-001-001  Screening        10  SYSBP     Systolic Blood Pressure   122      mmHg                 122  Supine
+    2  ACP-103-020-001-001  Screening        10  DIABP     Diastolic Blood Pressure  78       mmHg                  78  Supine
+    3  ACP-103-020-001-001  Screening        10  PULSE     Pulse Rate                68       beats/minute          68  Supine
+    4  ACP-103-020-001-001  Screening        10  RESP      Respiratory Rate          14       breaths/minute        14
+    5  ACP-103-020-001-001  Screening        10  TEMP      Temperature               98.4     F                   98.4
+    6  ACP-103-020-001-001  Screening        10  HEIGHT    Height                    178      cm                   178
+    7  ACP-103-020-001-001  Screening        10  WEIGHT    Weight                    175      lbs                  175
+    8  ACP-103-020-001-001  Screening        10  BMI       Body Mass Index           22.1     kg/m2               22.1
+    9  ACP-103-020-001-001  Day 1            15  SYSBP     Systolic Blood Pressure   124      mmHg                 124  Supine
+   10  ACP-103-020-001-001  Day 1            15  DIABP     Diastolic Blood Pressure  80       mmHg                  80  Supine
+   11  ACP-103-020-001-001  Day 1            15  PULSE     Pulse Rate                72       beats/minute          72  Supine
+   12  ACP-103-020-001-001  Day 1            15  RESP      Respiratory Rate          15       breaths/minute        15
+   13  ACP-103-020-001-001  Day 1            15  TEMP      Temperature               98.6     F                   98.6
+   14  ACP-103-020-001-001  Day 1            15  HEIGHT    Height                    178      cm                   178
+   15  ACP-103-020-001-001  Day 1            15  WEIGHT    Weight                    174      lbs                  174
+   16  ACP-103-020-001-001  Day 1            15  BMI       Body Mass Index           22.0     kg/m2                 22
+   17  ACP-103-020-001-002  Screening        10  SYSBP     Systolic Blood Pressure   138      mmHg                 138  Supine
+   18  ACP-103-020-001-002  Screening        10  DIABP     Diastolic Blood Pressure  88       mmHg                  88  Supine
+   19  ACP-103-020-001-002  Screening        10  PULSE     Pulse Rate                82       beats/minute          82  Supine
+   20  ACP-103-020-001-002  Screening        10  RESP      Respiratory Rate          16       breaths/minute        16
+   21  ACP-103-020-001-002  Screening        10  TEMP      Temperature               99.1     F                   99.1
+   22  ACP-103-020-001-002  Screening        10  HEIGHT    Height                    165      cm                   165
+   23  ACP-103-020-001-002  Screening        10  WEIGHT    Weight                    142      lbs                  142
+   24  ACP-103-020-001-002  Screening        10  BMI       Body Mass Index           22.4     kg/m2               22.4
+   25  ACP-103-020-001-002  Day 1            15  SYSBP     Systolic Blood Pressure   142      mmHg                 142  Standing
+   26  ACP-103-020-001-002  Day 1            15  DIABP     Diastolic Blood Pressure  90       mmHg                  90  Standing
+   27  ACP-103-020-001-002  Day 1            15  PULSE     Pulse Rate                90       beats/minute          90  Standing
+   28  ACP-103-020-001-002  Day 1            15  RESP      Respiratory Rate          16       breaths/minute        16
+   29  ACP-103-020-001-002  Day 1            15  TEMP      Temperature               99.0     F                     99
+   30  ACP-103-020-001-002  Day 1            15  HEIGHT    Height                    .        cm
+   31  ACP-103-020-001-002  Day 1            15  WEIGHT    Weight                    142      lbs                  142
+   32  ACP-103-020-001-002  Day 1            15  BMI       Body Mass Index           .        kg/m2
+   33  ACP-103-020-002-003  Screening        10  SYSBP     Systolic Blood Pressure   118      mmHg                 118  Supine
+   34  ACP-103-020-002-003  Screening        10  DIABP     Diastolic Blood Pressure  76       mmHg                  76  Supine
+   35  ACP-103-020-002-003  Screening        10  PULSE     Pulse Rate                64       beats/minute          64  Supine
+   36  ACP-103-020-002-003  Screening        10  RESP      Respiratory Rate          12       breaths/minute        12
+   37  ACP-103-020-002-003  Screening        10  TEMP      Temperature               98.2     F                   98.2
+   38  ACP-103-020-002-003  Screening        10  HEIGHT    Height                    170      cm                   170
+   39  ACP-103-020-002-003  Screening        10  WEIGHT    Weight                    165      lbs                  165
+   40  ACP-103-020-002-003  Screening        10  BMI       Body Mass Index           22.0     kg/m2                 22
+   41  ACP-103-020-002-003  Day 15           25  SYSBP     Systolic Blood Pressure   120      mmHg                 120  Supine
+   42  ACP-103-020-002-003  Day 15           25  DIABP     Diastolic Blood Pressure  78       mmHg                  78  Supine
+   43  ACP-103-020-002-003  Day 15           25  PULSE     Pulse Rate                66       beats/minute          66  Supine
+   44  ACP-103-020-002-003  Day 15           25  RESP      Respiratory Rate          14       breaths/minute        14
+   45  ACP-103-020-002-003  Day 15           25  TEMP      Temperature               98.4     F                   98.4
+   46  ACP-103-020-002-003  Day 15           25  HEIGHT    Height                    .        cm
+   47  ACP-103-020-002-003  Day 15           25  WEIGHT    Weight                    164      lbs                  164
+   48  ACP-103-020-002-003  Day 15           25  BMI       Body Mass Index           .        kg/m2
+   49  ACP-103-020-002-004  Day 29           35  SYSBP     Systolic Blood Pressure   130      mmHg                 130  Supine
+   50  ACP-103-020-002-004  Day 29           35  DIABP     Diastolic Blood Pressure  84       mmHg                  84  Supine
+   51  ACP-103-020-002-004  Day 29           35  PULSE     Pulse Rate                70       beats/minute          70  Supine
+   52  ACP-103-020-002-004  Day 29           35  RESP      Respiratory Rate          14       breaths/minute        14
+   53  ACP-103-020-002-004  Day 29           35  TEMP      Temperature               37.2     C                   37.2
+   54  ACP-103-020-002-004  Day 29           35  HEIGHT    Height                    .        cm
+   55  ACP-103-020-002-004  Day 29           35  WEIGHT    Weight                    .        lbs
+   56  ACP-103-020-002-004  Day 29           35  BMI       Body Mass Index           .        kg/m2
+
+-------------------------------------------------------------------------------
+

@@ -1,0 +1,35 @@
+                                 SDTM LB (Hematology) — remapped tests, visits, EPOCHs                                  
+
+
+PROC PRINT: LB2
+-------------------------------------------------------------------------------
+
+  Obs              USUBJID  LBTESTCD        LBTEST  LBORRES  LBORRESU  LBSTRESN   LBNRIND      VISIT  VISITNUM      EPOCH  LBDTC
+-----  -------------------  --------  ------------  -------  --------  --------  --------  ---------  --------  ---------  -----
+    1  ACP-103-020-001-001  HGB       Hemoglobin    14.2     g/dL          14.2  Normal    Screening        10  SCREENING  23265
+    2  ACP-103-020-001-001  HCT       Hematocrit    42.1     %             42.1  Normal    Screening        10  SCREENING  23265
+    3  ACP-103-020-001-001  WBC       Leukocytes    6.8      10^9/L         6.8  Normal    Screening        10  SCREENING  23265
+    4  ACP-103-020-001-001  RBC       Erythrocytes  4.95     10^12/L       4.95  Normal    Screening        10  SCREENING  23265
+    5  ACP-103-020-001-001  HGB       Hemoglobin    13.9     g/dL          13.9  Normal    Day 1            15  TREATMENT  23284
+    6  ACP-103-020-001-001  HCT       Hematocrit    41.5     %             41.5  Normal    Day 1            15  TREATMENT  23284
+    7  ACP-103-020-001-001  WBC       Leukocytes    7.2      10^9/L         7.2  Normal    Day 1            15  TREATMENT  23284
+    8  ACP-103-020-001-001  PLAT      Platelets     245      10^9/L         245  Normal    Day 1            15  TREATMENT  23284
+    9  ACP-103-020-001-002  HGB       Hemoglobin    12.1     g/dL          12.1  Normal    Day 15           25  TREATMENT  23298
+   10  ACP-103-020-001-002  HCT       Hematocrit    36.8     %             36.8  Abnormal  Day 15           25  TREATMENT  23298
+   11  ACP-103-020-001-002  WBC       Leukocytes    5.1      10^9/L         5.1  Normal    Day 15           25  TREATMENT  23298
+   12  ACP-103-020-001-002  RBC       Erythrocytes  4.21     10^12/L       4.21  Normal    Day 15           25  TREATMENT  23298
+   13  ACP-103-020-002-003  HGB       Hemoglobin    11.8     g/dL          11.8  Abnormal  Day 29           35  TREATMENT  23312
+   14  ACP-103-020-002-003  EOS       Eosinophils   3.2      %              3.2  Normal    Day 29           35  TREATMENT  23312
+   15  ACP-103-020-002-003  LYM       Lymphocytes   28       %               28  Normal    Day 29           35  TREATMENT  23312
+   16  ACP-103-020-002-003  NEUT      Neutrophils   65       %               65  Normal    Day 29           35  TREATMENT  23312
+   17  ACP-103-020-002-003  MONO      Monocytes     4        %                4  Normal    Day 29           35  TREATMENT  23312
+   18  ACP-103-020-002-003  BASO      Basophils     0.5      %              0.5  Normal    Day 29           35  TREATMENT  23312
+   19  ACP-103-020-002-004  HGB       Hemoglobin    14.5     g/dL          14.5  Normal    Day 43           45  TREATMENT  23326
+   20  ACP-103-020-002-004  HCT       Hematocrit    43.0     %               43  Normal    Day 43           45  TREATMENT  23326
+   21  ACP-103-020-002-004  WBC       Leukocytes    6.9      10^9/L         6.9  Normal    Day 43           45  TREATMENT  23326
+   22  ACP-103-020-002-004  RBC       Erythrocytes  4.85     10^12/L       4.85  Normal    Day 43           45  TREATMENT  23326
+   23  ACP-103-020-002-004  HGB       Hemoglobin    14.7     g/dL          14.7  Normal    Follow-Up        55  TREATMENT  23333
+   24  ACP-103-020-002-004  WBC       Leukocytes    6.5      10^9/L         6.5  Normal    Follow-Up        55  TREATMENT  23333
+
+-------------------------------------------------------------------------------
+

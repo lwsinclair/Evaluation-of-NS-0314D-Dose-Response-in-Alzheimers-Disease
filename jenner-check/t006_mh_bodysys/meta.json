@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_mh_bodysys",
+  "source_file": "Programs/MH.sas",
+  "source_commit": "577071210b8dbda2b73845c67c8b986b599c292b",
+  "tier": "real_data",
+  "notes": "Adapts the SDTM MH body-system mapping from Programs/MH.sas. Bundle ships 14 MH rows so every BDYSYS 1..14 -> MHBODSYS label branch executes, plus a small DM stand-in so the MHSTDY derivation merge runs."
+}

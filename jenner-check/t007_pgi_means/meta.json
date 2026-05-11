@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_pgi_means",
+  "source_file": "Programs/PGIT1.sas",
+  "source_commit": "577071210b8dbda2b73845c67c8b986b599c292b",
+  "tier": "real_data",
+  "notes": "Adapts the PGI summary-by-treatment-and-visit table from Programs/PGIT1.sas. Bundle ships 16-subject ADSL and 64 ADPGI rows (4 visits per subject) so PROC MEANS produces a fully-populated 16-row summary across dose arms and visits."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_dm_demog",
+  "source_file": "Programs/DM.sas",
+  "source_commit": "577071210b8dbda2b73845c67c8b986b599c292b",
+  "tier": "real_data",
+  "notes": "Adapts the SDTM DM mapping from Programs/DM.sas. Original pulled raw.demog and raw.inco from libname raw \"/home/u63430413/ACP-103-020/RAW\"; bundle ships equivalent 12-subject mock datalines so SUBSTR/COMPRESS/INPUT/PUT mapping and merge logic execute exactly as written."
+}

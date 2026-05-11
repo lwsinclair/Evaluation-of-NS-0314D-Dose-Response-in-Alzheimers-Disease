@@ -1,0 +1,22 @@
+                                 SDTM MH — body-system mapping, ongoing flag, study day                                 
+
+
+PROC PRINT: mh2
+-------------------------------------------------------------------------------
+
+  Obs              USUBJID  MHREFID             MHTERM          MHBODSYS                    MHCAT  MHSTDTC  MHENRTPT  MHSTDY
+-----  -------------------  -------  -----------------  ----------------  -----------------------  -------  --------  ------
+    1  ACP-103-020-001-001        1  Eczema             Dermatological    General Medical History  2018-06
+    2  ACP-103-020-001-001        2  Otitis_media       HEENT             General Medical History  2020-03
+    3  ACP-103-020-001-002        1  Bronchial_asthma   Respiratory       General Medical History  2015-11
+    4  ACP-103-020-001-002        2  Hypertension       Cardiovascular    General Medical History  2019-02
+    5  ACP-103-020-001-003        1  GERD               Gastrointestinal  General Medical History  2017-07
+    6  ACP-103-020-002-005        1  Anemia             Blood/Lymphatic   General Medical History  2020-05
+    7  ACP-103-020-002-005        2  Osteoarthritis     Musculoskeletal   General Medical History  2018-08
+    8  ACP-103-020-002-006        1  Seasonal_rhinitis  Allergies         General Medical History  2023-03
+    9  ACP-103-020-002-006        2  Depression         Psychiatric       General Medical History  2019-10
+   10  ACP-103-020-002-007        1  Cholecystectomy    Surgical          General Medical History  2010-06
+   11  ACP-103-020-002-007        2  Other_condition    Other             General Medical History  2022-02
+
+-------------------------------------------------------------------------------
+

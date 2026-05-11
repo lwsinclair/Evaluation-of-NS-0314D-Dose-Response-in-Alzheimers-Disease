@@ -1,0 +1,25 @@
+{
+  "_captured_at": "2026-05-11T00:00:00Z",
+  "_captured_run_id": "r_019e16ddce6f7250ab863ba0cc3af396",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: Read 12 rows from demog.",
+    "NOTE: Read 8 rows from inco.",
+    "NOTE: Option VALIDVARNAME changed to UPCASE."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "output_contains": [
+    "SDTM DM mapping",
+    "ACP-103-020-001-001",
+    "ACP-103-020-002-012",
+    "BLACK OR AFRICAN AMERICAN",
+    "ASIAN",
+    "WHITE"
+  ],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

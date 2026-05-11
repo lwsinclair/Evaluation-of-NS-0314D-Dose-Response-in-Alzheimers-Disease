@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_adsl_flags",
+  "source_file": "Programs/ADSL.sas",
+  "source_commit": "577071210b8dbda2b73845c67c8b986b599c292b",
+  "tier": "real_data",
+  "notes": "Adapts the ADSL derivation from Programs/ADSL.sas. Original reads sdtm_raw.dm; bundle provides an 8-subject mock with full coverage of race/ethnic/sex/arm branches. The age band ladder uses chained comparisons; output values for AGEGR1 reflect Jenner's current handling of those expressions."
+}

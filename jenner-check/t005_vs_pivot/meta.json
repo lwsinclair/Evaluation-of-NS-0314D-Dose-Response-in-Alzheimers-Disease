@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_vs_pivot",
+  "source_file": "Programs/VS.sas",
+  "source_commit": "577071210b8dbda2b73845c67c8b986b599c292b",
+  "tier": "real_data",
+  "notes": "Adapts the wide-to-long vital-signs pivot from Programs/VS.sas. Bundle ships 7 source rows so the eight conditional OUTPUTs (SYSBP, DIABP, PULSE, RESP, TEMP, HEIGHT, WEIGHT, BMI) all fire and the Supine/Standing VSEVAL mapping is exercised."
+}

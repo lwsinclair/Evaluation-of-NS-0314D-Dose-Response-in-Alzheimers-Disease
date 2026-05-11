@@ -1,0 +1,42 @@
+/* t006_mh_bodysys autoexec
+ *
+ * Provides the mock raw.MH dataset that MH.sas reads. Rows span the
+ * BDYSYS code range 1..14 so the script's 14-arm IF-THEN lookup of
+ * MHBODSYS labels exercises every branch.
+ */
+options obs=100;
+
+data MH;
+  length SUBJECT $10 SITE $10 MHCOND $50;
+  input SUBJECT $ SITE $ MHSEQ MHCOND $ BDYSYS MHMM MHYY MHONGO;
+  datalines;
+ABC001 SITE001 1 Eczema 1 06 2018 0
+ABC001 SITE001 2 Otitis_media 2 03 2020 0
+ABC002 SITE001 1 Bronchial_asthma 3 11 2015 1
+ABC002 SITE001 2 Hypertension 4 02 2019 1
+ABC003 SITE001 1 GERD 5 07 2017 0
+ABC003 SITE002 2 Hypothyroidism 6 09 2021 1
+ABC004 SITE002 1 BPH 7 04 2016 0
+ABC004 SITE002 2 Migraine 8 12 2014 1
+ABC005 SITE002 1 Anemia 9 05 2020 1
+ABC005 SITE002 2 Osteoarthritis 10 08 2018 1
+ABC006 SITE002 1 Seasonal_rhinitis 11 03 2023 0
+ABC006 SITE002 2 Depression 12 10 2019 1
+ABC007 SITE002 1 Cholecystectomy 13 06 2010 0
+ABC007 SITE002 2 Other_condition 14 02 2022 1
+;
+run;
+
+data dm;
+  length USUBJID $40 RFSTDTC $20;
+  input USUBJID $ RFSTDTC $;
+  datalines;
+ACP-103-020-001-001 2023-10-01
+ACP-103-020-001-002 2023-10-01
+ACP-103-020-001-003 2023-10-02
+ACP-103-020-001-004 2023-10-02
+ACP-103-020-002-005 2023-10-03
+ACP-103-020-002-006 2023-10-03
+ACP-103-020-002-007 2023-10-04
+;
+run;

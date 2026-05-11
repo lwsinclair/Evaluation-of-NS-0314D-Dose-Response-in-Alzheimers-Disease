@@ -1,0 +1,92 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 200.
+NOTE: DATA ADSL
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote ADSL (20 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA ADAE
+
+NOTE: Processing inline DATALINES (43 lines)
+
+NOTE: Read 43 rows from DATALINES.
+NOTE: Wrote ADAE (43 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option VALIDVARNAME changed to UPCASE.
+NOTE: PROC SQL 
+
+NOTE: Macro variable TOT1 = 5
+NOTE: Macro variable TOT2 = 5
+NOTE: Macro variable TOT3 = 5
+NOTE: Macro variable TOT4 = 5
+NOTE: PROC SQL statement used.
+NOTE: 50_mg_QD  arm denom = 5
+NOTE: 100_mg_QD arm denom = 5
+NOTE: 250_mg_QD arm denom = 5
+NOTE: 450_mg_QD arm denom = 5
+NOTE: DATA ae
+
+
+NOTE: Read 43 rows from ADAE.
+NOTE: Wrote ae (43 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=ae
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: 8 duplicate observations were deleted.
+NOTE: Read 43 rows from ae.
+NOTE: Wrote subji (35 rows, 7 columns).
+NOTE: NOEQUALS option acknowledged. Note: Jenner uses stable sort, so original order of ties is always preserved.
+NOTE: PROC SORT statement used.
+NOTE: PROC FREQ
+NOTE: Output dataset subji2 has 15 observations and 9 variables.
+NOTE: ODS plot written: freq_mosaic_trtan_trta.spec.json
+NOTE: ODS plot written: freq_mosaic_trta_aebodsys.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: DATA count_soc
+
+
+NOTE: Read 15 rows from subji2.
+NOTE: Wrote count_soc (15 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to AE SOC summary — count and percent of subjects with >=1 event, by dose arm.
+NOTE: PROC PRINT data=count_soc
+
+NOTE: PROC PRINT completed: 15 observations printed, 6 variables
+NOTE: PROC SORT data=ae
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 43 rows from ae.
+NOTE: Wrote subji1 (43 rows, 7 columns).
+NOTE: NOEQUALS option acknowledged. Note: Jenner uses stable sort, so original order of ties is always preserved.
+NOTE: PROC SORT statement used.
+NOTE: PROC FREQ
+NOTE: Output dataset subji3 has 32 observations and 10 variables.
+NOTE: ODS plot written: freq_mosaic_trtan_trta.spec.json
+NOTE: ODS plot written: freq_mosaic_trta_aebodsys.spec.json
+NOTE: ODS plot written: freq_mosaic_aebodsys_aedecod.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: DATA count_pt
+
+
+NOTE: Read 32 rows from subji3.
+NOTE: Wrote count_pt (32 rows, 13 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to AE PT summary — preferred term within SOC by dose arm.
+NOTE: PROC PRINT data=count_pt
+
+NOTE: PROC PRINT completed: 32 observations printed, 7 variables

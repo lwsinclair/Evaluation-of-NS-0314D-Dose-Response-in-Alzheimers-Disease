@@ -1,0 +1,28 @@
+{
+  "_captured_at": "2026-05-11T00:00:00Z",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: Read 14 rows from MH.",
+    "NOTE: Wrote MH1 (14 rows,"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "output_contains": [
+    "SDTM MH",
+    "Dermatological",
+    "HEENT",
+    "Respiratory",
+    "Cardiovascular",
+    "Gastrointestinal",
+    "Blood/Lymphatic",
+    "Musculoskeletal",
+    "Allergies",
+    "Psychiatric",
+    "Surgical"
+  ],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

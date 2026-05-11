@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_lb_remapping",
+  "source_file": "Programs/LB.sas",
+  "source_commit": "577071210b8dbda2b73845c67c8b986b599c292b",
+  "tier": "real_data",
+  "notes": "Adapts the LBHE (hematology) mapping block from Programs/LB.sas. Bundle ships 24 rows of mock hematology data covering 10 tests at 5 visits (Screening, Day 1/15/29/43, Follow-Up) so every LBTEST -> LBTESTCD lookup branch executes."
+}
